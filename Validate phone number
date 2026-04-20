@@ -1,0 +1,19 @@
+# aim: validate phone number
+# coder: Shamal 
+
+import re
+
+print("Phone Number and Email ID Validator")
+phone_number Input("Enter your 10-digit Mobile number: ")
+email_id= input("Enter your College email ID: ")
+phone_pattern re.compile(r'^\d{10}$')
+# College email domain is eng.rizvi.edu.in
+email_pattern re.compile(r'^[a-zA-Z0-9_%+-]+@eng\.rizvi\.edu.in$')
+if phone_pattern.match(phone_number):
+   print("Valid Mobile phone number.")
+else: 
+  print("invalid mobile phone number")
+if email pattern.match(email_id):
+   print("Valid College email ID.")
+else:
+  print("Invalid College email ID.")
